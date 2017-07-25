@@ -1,4 +1,3 @@
-# Things to look out for in icon pull requests
 
 ### Distributions
 SVG files are generated from sketch files using `sketchtool`. Ensure that the following distributions are
