@@ -8,6 +8,8 @@ updated for each modified or added icon:
 - `dist/js/`
 - `dist/sprite/`
 
+### Sketch files
+Sketch file names should be lower case. Third party icons (eg. facebook, twitter) should be prefixed with `external-`. Native-only sketch icon files should be prefixed with `native-`.
 
 ### Default size
 Check the icon updates in `dist/optimized/` for the correct default sizing attributes:
